@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Recifes Lendários — Corais e Recifes</title>
+<link rel="stylesheet" href="style.css">
+
+  <!-- Bibliotecas -->
+  <script defer src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.8.0/dist/tf.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+</head>
+<body>
+<header>
+<h2>Recifes Lendários 🌊</h2>
+<div class="tabs">
+<button class="tab-btn" id="abrirIA">IA de Reconhecimento</button>
+<button class="tab-btn">Chat-bot</button>
+</div>
+</header>
+
+
+<main>
+<h3>Projeto de Corais e Recifes</h3>
+<p>Os corais e recifes são essenciais para a vida marinha e até para os humanos. Eles formam ecossistemas coloridos e cheios de vida, que protegem a costa e servem de abrigo para milhares de espécies.</p>
+<img src="static/20251110_1420_Corais no Oceano_simple_compose_01k9qcck30fqqskgbmgew9d3c5.png" alt="Recife de coral colorido">
+
+
+<h4>🌊 Corais</h4>
+<p>Os corais são <strong>animais marinhos</strong> que vivem em colônias chamadas <strong>pólipos</strong>. Eles criam estruturas de cálcio e vivem em parceria com algas que lhes dão energia e cor. Por isso, precisam de <strong>luz solar</strong> e <strong>águas limpas</strong>.</p>
+<img src="static/20251110_1433_Close de Pólipos Corais_simple_compose_01k9qd4smnerbsj4tj5j2sv565.png" alt="Close de pólipos de coral">
+
+
+<h4>🏡 Recifes</h4>
+<p>Os recifes são grandes formações feitas por milhões de corais ao longo de milhares de anos. São conhecidos como as <strong>florestas tropicais do mar</strong> e abrigam cerca de <strong>25% da vida marinha</strong>. Também ajudam a proteger as costas e geram turismo e pesca sustentável.</p>
+<img src="static/20251110_1420_Corais no Oceano_simple_compose_01k9qcck30fqqskgbmgew9d3c5.png" alt="Grande Barreira de Corais">
+
+
+<h4>⚠️ Ameaças</h4>
+<ul>
+<li><strong>Aquecimento global</strong>: causa o branqueamento dos corais.</li>
+<li><strong>Poluição</strong> por plásticos e esgoto.</li>
+<li><strong>Pesca predatória</strong> e destruição de habitats.</li>
+<li><strong>Acidificação</strong> dos oceanos devido ao excesso de CO₂.</li>
+</ul>
+<img src="static/20251110_1425_Corais Desbotados_simple_compose_01k9qcrnvrfersveh6bbztp2pc.png" alt="Coral branqueado">
+
+
+<h4>🐚 Curiosidades</h4>
+<ul>
+<li>Os corais parecem plantas, mas são animais.</li>
+<li>Podem viver por milhares de anos.</li>
+<li>Os recifes abrigam 25% da vida marinha, mesmo cobrindo menos de 1% do oceano.</li>
+<li>São essenciais para o equilíbrio dos mares.</li>
+</ul>
+
+
+<p><strong>Autores:</strong> Pedro Alberto J. Costa, Eduardo A. de Souza e Pietro dos S. Pociano</p>
+</main>
+
+ <!-- Modal da câmera (inicialmente escondido) -->
+  <div id="cameraModal" class="modal" aria-hidden="true" style="display:none;">
+    <div class="modal-content">
+      <button id="fecharModal" class="botao-fechar" title="Fechar">❌</button>
+      <h2 class="modal-title">Reconhecimento Facial</h2>
+      <div class="video-wrap">
+        <video id="video" autoplay muted playsinline></video>
+      </div>
+      <div class="controls">
+        <button id="tirarFoto" class="botao-foto" title="Tirar foto">📸</button>
+      </div>
+      <p id="modalStatus" class="modal-status">Aguardando...</p>
+      <canvas id="fotoCanvas" style="display:none;"></canvas>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
